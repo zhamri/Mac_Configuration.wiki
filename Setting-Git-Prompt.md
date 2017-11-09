@@ -10,7 +10,9 @@
 * export PS1='$(__git_ps1 "(%s)") \W $ '
 
 ### Create file '.bash_profile'
-* export CLICOLOR=1
-* if [ -f ~/.bashrc ]; then
-* 	source ~/.bashrc
-* fi
+```bash
+export CLICOLOR=1
+if [ -f ~/.bashrc ]; then
+ 	source ~/.bashrc
+fi
+```
