@@ -3,6 +3,12 @@
 % brew install jenv
 ```
 
+### Initialize jenv
+```
+% echo eval "$(jenv init -)" >> /Users/zhamri/.zshrc
+% source .zshrc
+```
+
 ### List all the installed JDK
 ```
 % ls /Library/Java/JavaVirtualMachines/
@@ -33,11 +39,6 @@ jdk-11.0.8.jdk		openjdk-8.jdk
   openjdk64-1.8.0.312
   openjdk64-11.0.12
   openjdk64-17.0.1
-```
-
-### Update .zshrc
-```
-% source .zshrc
 ```
 
 ### Switch JDK versions
