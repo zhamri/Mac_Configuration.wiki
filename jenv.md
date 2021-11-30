@@ -18,6 +18,13 @@
 % source ~/.zshrc
 ```
 
+### For compilers to find openjdk
+```
+% export CPPFLAGS="-I/usr/local/opt/openjdk@8/include"
+% export CPPFLAGS="-I/usr/local/opt/openjdk@11/include"
+% export CPPFLAGS="-I/usr/local/opt/openjdk@17/include"
+```
+
 ## Install jenv
 ```
 % brew install jenv
