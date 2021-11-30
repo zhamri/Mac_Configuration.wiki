@@ -107,3 +107,4 @@ OpenJDK 64-Bit Server VM (build 25.312-b00, mixed mode)
 
 ### Reference
 1. https://eliflores.dev/blog/post/working-with-different-java-versions/
+1. https://mkyong.com/java/how-to-install-java-on-mac-osx/
