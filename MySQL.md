@@ -6,16 +6,19 @@ brew services list
 ### Install MySQL
 ```
 brew install mysql
+brew install mysql@8.4
 ```
 
 ### Start MySQL
 ```
 brew services start mysql
+brew services start mysql@8.4
 ```
 
 ### Stop MySQL
 ```
 brew services stop mysql
+brew services stop mysql@8.4
 ```
 
 ### Restart MySQL
