@@ -49,3 +49,11 @@ mysql.server start
 brew unlink mysql
 brew link mysql@5.7
 ```
+
+### Log into MySQL and Check Version
+```
+mysql -u root
+mysql -u root -p
+
+SELECT VERSION();
+```
