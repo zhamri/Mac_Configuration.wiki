@@ -6,6 +6,16 @@ brew info mysql
 mysql --version
 ```
 
+### Check Available Versions
+```
+brew search mysql@
+```
+
+### Check Previously Installed Versions
+```
+brew list --versions mysql
+```
+
 ### Install MySQL
 ```
 brew install mysql
@@ -32,4 +42,10 @@ brew services restart mysql
 ### Manually Start MySQL
 ```
 mysql.server start
+```
+
+### Switch Between Versions Using `brew link`
+```
+brew unlink mysql
+brew link mysql@5.7
 ```
