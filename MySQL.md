@@ -1,6 +1,9 @@
 ### Check MySQL Status
 ```
 brew services list
+
+brew info mysql
+mysql --version
 ```
 
 ### Install MySQL
